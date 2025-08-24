@@ -10,17 +10,28 @@
 
 <body>
 
-  <!-- You may reorganise the whole HTML, as long as your form achieves the same effect. -->
-  <form onsubmit="return !1">
-    <h5>Swap</h5>
-    <label for="input-amount">Amount to send</label>
-    <input id="input-amount" />
+   <div class="swap-container">
+    <h2>Currency Swap</h2>
 
-    <label for="output-amount">Amount to receive</label>
-    <input id="output-amount" />
+    <div class="form-group">
+      <label for="fromToken">From</label>
+      <select id="fromToken"></select>
+      <input type="number" id="fromAmount" placeholder="Enter amount" min="0">
+    </div>
 
-    <button>CONFIRM SWAP</button>
-  </form>
+    <div class="swap-icon">⇅</div>
+
+    <div class="form-group">
+      <label for="toToken">To</label>
+      <select id="toToken"></select>
+      <input type="text" id="toAmount" disabled placeholder="Converted amount">
+    </div>
+
+    <div class="rate-info" id="rateInfo"></div>
+
+    <button id="swapBtn">Swap</button>
+    <div class="message" id="message"></div>
+  </div>
   <script src="script.js"></script>
 </body>
 
